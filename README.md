@@ -1,2 +1,43 @@
 # Laborator-Rabota-s-GitHub
-Лабораторная работа: Работа с GitHub. Создание репозиториев, загрузка файлов, ссылки на прототипы Figma и совместная работа.
+
+## Краткое описание
+Репозиторий лабораторной работы по теме «Работа с GitHub»: создание репозитория, загрузка файлов, ссылки на прототипы Figma, работа с ветками, Pull Requests, Issues и оформление README.md.
+
+## Цель работы / задачи
+Освоить создание и управление репозиториями, загрузку файлов и прототипов, работу с ветками, Pull Requests, Issues и оформление README.md полностью в браузере.
+
+## Инструкция по использованию файлов
+- Файлы лабораторной работы находятся в папке `labs/`.
+- Пример структуры папок: `folder1/lab1.txt`.
+- Скриншоты интерфейса находятся в папке `images/`.
+- Ответы на контрольные вопросы: `docs/control_questions.md`.
+
+## Структура проекта
+```
+Laborator-Rabota-s-GitHub/
+├── README.md
+├── labs/
+│   └── Laborator-Rabota-s-GitHub.pdf
+├── images/
+│   └── screenshot.png
+├── folder1/
+│   └── lab1.txt
+└── docs/
+    └── control_questions.md
+```
+
+## Прототипы Figma
+- Макет 1: https://www.figma.com/file/example1/prototype
+- Макет 2: https://www.figma.com/file/example2/prototype
+
+## Скриншоты
+![Интерфейс](images/screenshot.png)
+
+## Ссылки на лабораторные работы
+- Лабораторная работа (PDF): [labs/Laborator-Rabota-s-GitHub.pdf](labs/Laborator-Rabota-s-GitHub.pdf)
+
+## Авторы / участники
+- toleapara-design
+
+## Контакты / обратная связь
+Оставляйте комментарии в Issues или Pull Requests репозитория.
