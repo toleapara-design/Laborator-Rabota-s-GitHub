@@ -41,3 +41,6 @@ Laborator-Rabota-s-GitHub/
 
 ## Контакты / обратная связь
 Оставляйте комментарии в Issues или Pull Requests репозитория.
+
+## Обновление (ветка feature-update-readme)
+README обновлён в рамках Pull Request для демонстрации работы с ветками.
