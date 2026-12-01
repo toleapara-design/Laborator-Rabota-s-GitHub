@@ -32,8 +32,8 @@ Laborator-Rabota-s-GitHub/
 ```
 
 ## Прототипы Figma
-- Макет 1: https://www.figma.com/file/example1/prototype
-- Макет 2: https://www.figma.com/file/example2/prototype
+- Макет 1: реальная ссылка пока не предоставлена.
+- Макет 2: реальная ссылка пока не предоставлена.
 
 (Реальные ссылки можно заменить на ваши прототипы.)
 
@@ -51,3 +51,6 @@ Laborator-Rabota-s-GitHub/
 
 ## Контакты / обратная связь
 Оставляйте комментарии в Issues или Pull Requests репозитория.
+
+## Обновление (ветка feature-update-readme)
+README обновлён в рамках Pull Request для демонстрации работы с ветками.
