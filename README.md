@@ -8,8 +8,9 @@
 
 ## Инструкция по использованию файлов
 - Файлы лабораторной работы находятся в папке `labs/`.
-- Пример структуры папок: `folder1/lab1.txt`.
+- Документация и отчёты: `docs/`.
 - Скриншоты интерфейса находятся в папке `images/`.
+- Пример структуры папок: `folder1/lab1.txt`, `folder2/notes.txt`.
 - Ответы на контрольные вопросы: `docs/control_questions.md`.
 
 ## Структура проекта
@@ -18,26 +19,35 @@ Laborator-Rabota-s-GitHub/
 ├── README.md
 ├── labs/
 │   └── Laborator-Rabota-s-GitHub.pdf
+├── docs/
+│   ├── control_questions.md
+│   └── lab_report.docx
 ├── images/
-│   └── screenshot.png
+│   ├── screenshot.png
+│   └── extra.png
 ├── folder1/
 │   └── lab1.txt
-└── docs/
-    └── control_questions.md
+└── folder2/
+    └── notes.txt
 ```
 
 ## Прототипы Figma
 - Макет 1: https://www.figma.com/file/example1/prototype
 - Макет 2: https://www.figma.com/file/example2/prototype
 
+(Реальные ссылки можно заменить на ваши прототипы.)
+
 ## Скриншоты
 ![Интерфейс](images/screenshot.png)
+![Дополнительный скриншот](images/extra.png)
 
 ## Ссылки на лабораторные работы
 - Лабораторная работа (PDF): [labs/Laborator-Rabota-s-GitHub.pdf](labs/Laborator-Rabota-s-GitHub.pdf)
+- Отчёт (DOCX): [docs/lab_report.docx](docs/lab_report.docx)
 
 ## Авторы / участники
 - toleapara-design
+- awyzyyy1
 
 ## Контакты / обратная связь
 Оставляйте комментарии в Issues или Pull Requests репозитория.
