@@ -32,10 +32,8 @@ Laborator-Rabota-s-GitHub/
 ```
 
 ## Прототипы Figma
-- Макет 1: реальная ссылка пока не предоставлена.
-- Макет 2: реальная ссылка пока не предоставлена.
-
-(Реальные ссылки можно заменить на ваши прототипы.)
+- Макет 1 — [Страница репозитория](https://www.figma.com/design/RI927ffqXGTedGAsaKjmTq)
+- Макет 2 — [Страница Issue](https://www.figma.com/design/SMpMUCtToiOtG1R48jTFYL)
 
 ## Скриншоты
 ![Интерфейс](images/screenshot.png)
